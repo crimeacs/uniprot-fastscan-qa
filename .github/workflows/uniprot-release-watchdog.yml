@@ -27,9 +27,9 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Stream live UniProtKB/Swiss-Prot release and run release-freeze QA audit
         run: |
-          curl -fsSL https://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/reldate.txt -o reldate.txt
+          curl -fsSL https://ftp.uniprot.org/pub/databases/uniprot/current_release/reldate.txt -o reldate.txt
           cat reldate.txt
-          curl -fsSL https://ftp.ebi.ac.uk/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.fasta.gz -o uniprot_sprot.fasta.gz
+          curl -fsSL https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.fasta.gz -o uniprot_sprot.fasta.gz
           python3 swissprot_fastscan.py --self-audit -s uniprot_sprot.fasta.gz -o live_swissprot_stranded_errata.tsv
           wc -l live_swissprot_stranded_errata.tsv
           head -n 20 live_swissprot_stranded_errata.tsv
