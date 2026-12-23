@@ -1,0 +1,73 @@
+issue	stranded_accession	stranded_entry	stranded_name	stranded_organism	donor_accession	donor_entry	recommended_name	recommended_gene	donor_pe	length_aa
+STRANDED_UNCHARACTERIZED_SWISSPROT	Q7SZ07	CP52B_XENLA	Uncharacterized protein C16orf52 homolog B	Xenopus laevis	Q8C784	MOSMO_MOUSE	Modulator of smoothened protein	Mosmo	1	167
+STRANDED_UNCHARACTERIZED_SWISSPROT	P52119	RATB_ECOLI	UPF0125 protein RatB	Escherichia coli (strain K12)	A7ZQ58	RNFH_ECO24	Protein RnfH	rnfH	3	96
+STRANDED_UNCHARACTERIZED_SWISSPROT	P16722	UL17_HCMVA	Uncharacterized protein UL17	Human cytomegalovirus (strain AD169)	F5HHT4	UL17_HCMVM	Protein UL17	UL17	3	104
+STRANDED_UNCHARACTERIZED_SWISSPROT	P16751	UL78_HCMVA	Uncharacterized protein UL78	Human cytomegalovirus (strain AD169)	F5HET1	UL78_HCMVM	Protein UL78	UL78	1	431
+STRANDED_UNCHARACTERIZED_SWISSPROT	F5HAS7	UL92_HCMVM	Uncharacterized protein UL92	Human cytomegalovirus (strain Merlin)	P16798	UL92_HCMVA	Protein UL92	UL92	3	201
+STRANDED_UNCHARACTERIZED_SWISSPROT	P09720	US13_HCMVA	Uncharacterized protein HVLF5	Human cytomegalovirus (strain AD169)	F5H9I4	US13_HCMVM	Membrane protein US13	US13	3	261
+STRANDED_UNCHARACTERIZED_SWISSPROT	P09716	US17_HCMVA	Uncharacterized protein HVLF1	Human cytomegalovirus (strain AD169)	F5H9N9	US17_HCMVM	Protein US17	US17	4	293
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0CA25	VF122_ASFWA	Uncharacterized protein C122R	African swine fever virus (isolate Warthog/Namibia/Wart80/1980)	P0CA22	RPB9_ASFK5	DNA-directed RNA polymerase RPB9 homolog	Ken-077	3	105
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0CAH6	VF448_ASFWA	Uncharacterized protein M448R	African swine fever virus (isolate Warthog/Namibia/Wart80/1980)	P0CAH5	VF448_ASFP4	Putative RNA-ligase	Pret-073	3	448
+STRANDED_UNCHARACTERIZED_SWISSPROT	A6T4E6	Y006_KLEP7	UPF0246 protein KPN78578_00060	Klebsiella pneumoniae subsp. pneumoniae (strain ATCC 700721 / MGH 78578)	A0A0H3GRF3	YAAA_KLEPH	DNA-binding and peroxide stress resistance protein YaaA	yaaA	3	257
+STRANDED_UNCHARACTERIZED_SWISSPROT	P59967	Y047_MYCBO	Uncharacterized protein Mb0047c	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WKI0	INO1_MYCTO	Inositol-3-phosphate synthase	ino1	3	367
+STRANDED_UNCHARACTERIZED_SWISSPROT	P67258	Y1005_NEIMA	UPF0125 protein NMA1005	Neisseria meningitidis serogroup A / serotype 4A (strain DSM 15465 / Z2491)	A1KT54	RNFH_NEIMF	Protein RnfH	rnfH	3	92
+STRANDED_UNCHARACTERIZED_SWISSPROT	P9WPI4	Y106_MYCTO	Uncharacterized protein MT0115	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	P9WPI5	Y106_MYCTU	Zinc chaperone Rv0106	Rv0106	1	398
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64692	Y109_MYCBO	Uncharacterized protein Mb0109	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WPI5	Y106_MYCTU	Zinc chaperone Rv0106	Rv0106	1	398
+STRANDED_UNCHARACTERIZED_SWISSPROT	Q8ZH12	Y1103_YERPE	UPF0125 protein YPO1103/y3077/YP_1053	Yersinia pestis	A4TNV0	RNFH_YERPP	Protein RnfH	rnfH	3	94
+STRANDED_UNCHARACTERIZED_SWISSPROT	Q83C31	Y1303_COXBU	UPF0125 protein CBU_1303	Coxiella burnetii (strain RSA 493 / Nine Mile phase I)	A9KGA1	RNFH_COXBN	Protein RnfH	rnfH	3	101
+STRANDED_UNCHARACTERIZED_SWISSPROT	P9WLZ2	Y1367_MYCTO	Uncharacterized protein MT1414	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	P9WLZ3	Y1367_MYCTU	Protein Rv1367c	Rv1367c	1	401
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64836	Y1433_MYCBO	Uncharacterized protein Mb1433c	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WLZ1	VPB10_MYCTU	Putative antitoxin VapB10	vapB10	1	85
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64878	Y1586_MYCBO	Uncharacterized protein Mb1586	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WLU3	VPB11_MYCTU	Antitoxin VapB11	vapB11	1	72
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64898	Y1858_MYCBO	Uncharacterized protein Mb1858	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WJA9	GARA_MYCTU	Glycogen accumulation regulator GarA	garA	1	162
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0A5G2	Y2093_MYCBO	Uncharacterized protein Mb2093c	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WLL9	Y2067_MYCTU	S-adenosyl-L-methionine-dependent methyltransferase Rv2067c	Rv2067c	1	407
+STRANDED_UNCHARACTERIZED_SWISSPROT	P9WLH4	Y2228_MYCTO	Uncharacterized protein MT2287	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	P9WLH5	RNHPH_MYCTU	Bifunctional protein Rv2228c	Rv2228c	1	364
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64956	Y2253_MYCBO	Uncharacterized protein Mb2253c	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WLH5	RNHPH_MYCTU	Bifunctional protein Rv2228c	Rv2228c	1	364
+STRANDED_UNCHARACTERIZED_SWISSPROT	P65028	Y2626_MYCBO	Uncharacterized protein Mb2626	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WFC3	VPB40_MYCTU	Antitoxin VapB40	vapB40	1	81
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0A5H0	Y2896_MYCBO	Uncharacterized protein Mb2896	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WL41	VPB43_MYCTU	Antitoxin VapB43	vapB43	1	85
+STRANDED_UNCHARACTERIZED_SWISSPROT	B2S9I5	Y3350_BRUA1	Uncharacterized protein BAbS19_I03350	Brucella abortus (strain S19)	Q8G2I3	T3HPD_BRUSU	Trans-3-hydroxy-L-proline dehydratase	BR0337	1	342
+STRANDED_UNCHARACTERIZED_SWISSPROT	P65078	Y3441_MYCBO	Uncharacterized protein Mb3441	Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97)	P9WF23	VPB47_MYCTU	Antitoxin VapB47	vapB47	1	99
+STRANDED_UNCHARACTERIZED_SWISSPROT	Q57F22	Y363_BRUAB	Uncharacterized protein BruAb1_0363	Brucella abortus biovar 1 (strain 9-941)	Q8G2I3	T3HPD_BRUSU	Trans-3-hydroxy-L-proline dehydratase	BR0337	1	342
+STRANDED_UNCHARACTERIZED_SWISSPROT	P9WGJ0	Y3661_MYCTO	Uncharacterized protein MT3761	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	P9WGJ1	Y3661_MYCTU	Probable phosphatase Rv3661	Rv3661	1	287
+STRANDED_UNCHARACTERIZED_SWISSPROT	Q2YPK6	Y366_BRUA2	Uncharacterized protein BAB1_0366	Brucella abortus (strain 2308)	Q8G2I3	T3HPD_BRUSU	Trans-3-hydroxy-L-proline dehydratase	BR0337	1	342
+STRANDED_UNCHARACTERIZED_SWISSPROT	B0CJW8	Y368_BRUSI	Uncharacterized protein BSUIS_A0368	Brucella suis (strain ATCC 23445 / NCTC 10510)	Q8G2I3	T3HPD_BRUSU	Trans-3-hydroxy-L-proline dehydratase	BR0337	1	342
+STRANDED_UNCHARACTERIZED_SWISSPROT	P43994	Y395_HAEIN	UPF0125 protein HI_0395	Haemophilus influenzae (strain ATCC 51907 / DSM 11121 / KW20 / Rd)	Q4QNE7	RNFH_HAEI8	Protein RnfH	rnfH	1	102
+STRANDED_UNCHARACTERIZED_SWISSPROT	P67259	Y796_NEIMB	UPF0125 protein NMB0796	Neisseria meningitidis serogroup B (strain ATCC BAA-335 / MC58)	A1KT54	RNFH_NEIMF	Protein RnfH	rnfH	3	92
+STRANDED_UNCHARACTERIZED_SWISSPROT	C4ZPT3	YAAA_ECOBW	UPF0246 protein YaaA	Escherichia coli (strain K12 / MC4100 / BW2952)	P0A8I3	YAAA_ECOLI	DNA-binding and peroxide stress resistance protein YaaA	yaaA	1	258
+STRANDED_UNCHARACTERIZED_SWISSPROT	B1XBD1	YAAA_ECODH	UPF0246 protein YaaA	Escherichia coli (strain K12 / DH10B)	P0A8I3	YAAA_ECOLI	DNA-binding and peroxide stress resistance protein YaaA	yaaA	1	258
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0A8I4	YAAA_SHIFL	UPF0246 protein YaaA	Shigella flexneri	P0A8I3	YAAA_ECOLI	DNA-binding and peroxide stress resistance protein YaaA	yaaA	1	258
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0AAS8	YBCJ_SHIFL	Uncharacterized protein YbcJ	Shigella flexneri	P0AAS7	YBCJ_ECOLI	Putative RNA-binding protein YbcJ	ybcJ	1	70
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0ACZ1	YEBG_ECO57	Uncharacterized protein YebG	Escherichia coli O157:H7	P0ACY9	YEBG_ECOLI	DNA damage-inducible protein YebG	yebG	2	96
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0ACZ0	YEBG_ECOL6	Uncharacterized protein YebG	Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)	P0ACY9	YEBG_ECOLI	DNA damage-inducible protein YebG	yebG	2	96
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64527	YEEW_ECO57	Uncharacterized protein YeeW	Escherichia coli O157:H7	P64526	YEEW_ECOLI	Protein YeeW	yeeW	1	64
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0AD36	YFDO_ECOL6	Uncharacterized protein YfdO	Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)	P0AD35	YFDO_ECOLI	Protein YfdO	yfdO	3	122
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64546	YFGG_ECO57	Uncharacterized protein YfgG	Escherichia coli O157:H7	P64545	YFGG_ECOLI	Protein YfgG	yfgG	1	63
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64547	YFGG_SHIFL	Uncharacterized protein YfgG	Shigella flexneri	P64545	YFGG_ECOLI	Protein YfgG	yfgG	1	63
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0AD44	YFHG_ECOLI	Uncharacterized protein YfhG	Escherichia coli (strain K12)	P0AD45	QSEG_ECO57	Quorum-sensing regulator protein G	qseG	1	237
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0AD46	YFHG_SHIFL	Uncharacterized protein YfhG	Shigella flexneri	P0AD45	QSEG_ECO57	Quorum-sensing regulator protein G	qseG	1	237
+STRANDED_UNCHARACTERIZED_SWISSPROT	P58318	YFJF_ECO57	UPF0125 protein YfjF	Escherichia coli O157:H7	B5Z235	RNFH_ECO5E	Protein RnfH	rnfH	3	96
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0A2L8	YFJF_SALTI	UPF0125 protein YfjF	Salmonella typhi	B4T2C3	RNFH_SALNS	Protein RnfH	rnfH	3	96
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0A2L7	YFJF_SALTY	UPF0125 protein YfjF	Salmonella typhimurium (strain LT2 / SGSC1412 / ATCC 700720)	B4T2C3	RNFH_SALNS	Protein RnfH	rnfH	3	96
+STRANDED_UNCHARACTERIZED_SWISSPROT	C4ZSP6	YHBQ_ECOBW	UPF0213 protein YhbQ	Escherichia coli (strain K12 / MC4100 / BW2952)	P45472	YHBQ_ECOLI	Nuclease YhbQ	yhbQ	1	100
+STRANDED_UNCHARACTERIZED_SWISSPROT	B1XGW7	YHBQ_ECODH	UPF0213 protein YhbQ	Escherichia coli (strain K12 / DH10B)	P45472	YHBQ_ECOLI	Nuclease YhbQ	yhbQ	1	100
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0ADW7	YHCC_ECO57	Uncharacterized protein YhcC	Escherichia coli O157:H7	P0ADW6	YHCC_ECOLI	Protein YhcC	yhcC	3	309
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64621	YHDU_ECO57	Uncharacterized protein YhdU	Escherichia coli O157:H7	P64619	YHDU_ECOLI	Inner membrane protein YhdU	yhdU	4	59
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64620	YHDU_ECOL6	Uncharacterized protein YhdU	Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)	P64619	YHDU_ECOLI	Inner membrane protein YhdU	yhdU	4	59
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0AFV3	YHID_ECO57	Uncharacterized protein YhiD	Escherichia coli O157:H7	P0AFV2	YHID_ECOLI	Putative magnesium transporter YhiD	yhiD	3	215
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0AF57	YJCO_ECO57	Uncharacterized protein YjcO	Escherichia coli O157:H7	P0AF56	YJCO_ECOLI	Sel1-repeat-containing protein YjcO	yjcO	3	229
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0AF58	YJCO_SHIFL	Uncharacterized protein YjcO	Shigella flexneri	P0AF56	YJCO_ECOLI	Sel1-repeat-containing protein YjcO	yjcO	3	229
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0ADD8	YJJQ_ECO57	Uncharacterized protein YjjQ	Escherichia coli O157:H7	P0ADD7	YJJQ_ECOLI	Putative transcription factor YjjQ	yjjQ	1	241
+STRANDED_UNCHARACTERIZED_SWISSPROT	P40891	YJW0_YEAST	Putative uncharacterized protein YJL220W	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	A0A023PXN9	YI171_YEAST	Putative uncharacterized membrane protein YIL171W-A	YIL171W-A	5	150
+STRANDED_UNCHARACTERIZED_SWISSPROT	P0CU22	YKBH_SCHPO	Uncharacterized protein SPAC823.17	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	O13886	TOM6_SCHPO	Mitochondrial import receptor subunit TOM6	tom6	3	48
+STRANDED_UNCHARACTERIZED_SWISSPROT	Q7DC27	YLBG_ECO57	Uncharacterized protein YlbG	Escherichia coli O157:H7	P77688	YLBG_ECOLI	Protein YlbG	ylbG	4	123
+STRANDED_UNCHARACTERIZED_SWISSPROT	Q32J95	YLBG_SHIDS	Uncharacterized protein YlbG	Shigella dysenteriae serotype 1 (strain Sd197)	P77688	YLBG_ECOLI	Protein YlbG	ylbG	4	123
+STRANDED_UNCHARACTERIZED_SWISSPROT	O68561	YOM2_PSEAE	UPF0125 protein PA4766	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	B7V1H8	RNFH_PSEA8	Protein RnfH	rnfH	3	101
+STRANDED_UNCHARACTERIZED_SWISSPROT	P68582	YOPN_BPSPB	Uncharacterized protein yopN	Bacillus phage SPbeta	P68581	YOPN_BACSU	SPbeta prophage-derived uncharacterized protein YopN	yopN	4	105
+STRANDED_UNCHARACTERIZED_SWISSPROT	P68584	YOSX_BPSPB	Uncharacterized protein yosX	Bacillus phage SPbeta	P68583	YOSX_BACSU	SPbeta prophage-derived uncharacterized protein YosX	yosX	4	117
+STRANDED_UNCHARACTERIZED_SWISSPROT	P68664	YQ54_BPP4	Uncharacterized protein ORF151	Enterobacteria phage P4	P68663	YQ54_SALTI	P4 prophage-derived uncharacterized protein t2654	t2654	4	151
+STRANDED_UNCHARACTERIZED_SWISSPROT	P68666	YQ55_BPP4	Uncharacterized protein ORF106	Enterobacteria phage P4	P68665	YQ55_SALTI	P4 prophage-derived uncharacterized protein t2655	t2655	4	106
+STRANDED_UNCHARACTERIZED_SWISSPROT	P65368	YQCA_ECO57	Uncharacterized protein YqcA	Escherichia coli O157:H7	P65367	YQCA_ECOLI	Flavodoxin YqcA	yqcA	1	149
+STRANDED_UNCHARACTERIZED_SWISSPROT	P65369	YQCA_SHIFL	Uncharacterized protein YqcA	Shigella flexneri	P65367	YQCA_ECOLI	Flavodoxin YqcA	yqcA	1	149
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64563	YQFE_ECOL6	Uncharacterized protein YqfE	Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)	P64562	YQFE_ECOLI	Putative protein YqfE	yqfE	5	76
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64571	YQGC_ECO57	Uncharacterized protein YqgC	Escherichia coli O157:H7	P64570	YQGC_ECOLI	Protein YqgC	yqgC	1	71
+STRANDED_UNCHARACTERIZED_SWISSPROT	P64589	YQJI_SHIFL	Uncharacterized protein YqjI	Shigella flexneri	P64588	YQJI_ECOLI	Transcriptional regulator YqjI	yqjI	1	207
+STRANDED_UNCHARACTERIZED_SWISSPROT	P62535	YR7C_ECOL6	Uncharacterized protein ORFC-like in prophage region	Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)	P62534	YR7C_ECOLX	Protein ORFc in retron Ec67		4	113
